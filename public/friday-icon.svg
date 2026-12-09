@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#101014" />
+  <rect x="1" y="1" width="62" height="62" rx="15" stroke="#27272A" stroke-width="2" />
+  <path
+    d="M22 18H44V24H28.5V30H40.5V36H28.5V46H22V18Z"
+    fill="url(#fridayGrad)"
+  />
+  <circle cx="43" cy="43" r="4" fill="#A78BFA" />
+  <defs>
+    <linearGradient id="fridayGrad" x1="22" y1="18" x2="44" y2="46" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA" />
+      <stop offset="1" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+</svg>
